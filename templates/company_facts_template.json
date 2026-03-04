@@ -1,0 +1,81 @@
+{
+  "_instructions": "Extract all available fields from the two input files (company info sheet + industry report). Save the completed file to /tmp/company_facts.json before building the report. Use null for any field not found in the source documents.",
+
+  "company": {
+    "name_cn": "Company Chinese Name",
+    "name_en": "Company English Name",
+    "domain_suggestion": "companyname.com",
+    "founded_year": null,
+    "location_city": "City, Province",
+    "industry_en": "product category in English",
+    "industry_cn": "行业中文名"
+  },
+
+  "production": {
+    "factory_size_sqm": null,
+    "headcount": null,
+    "annual_capacity": "X million units/year",
+    "key_equipment": []
+  },
+
+  "products": {
+    "categories": ["Product Type A", "Product Type B"],
+    "price_range_fob_usd": "$X – $Y",
+    "moq": "500 pcs per style",
+    "customization": ["OEM", "ODM"],
+    "key_materials": []
+  },
+
+  "certifications": {
+    "international": ["ISO 9001", "SGS"],
+    "product_safety_standards": ["ASTM", "EN71"],
+    "social_compliance": ["BSCI", "SEDEX"]
+  },
+
+  "markets": {
+    "primary_target": "United States",
+    "secondary_targets": [],
+    "countries_shipping_to": null,
+    "current_channels": ["Alibaba International Station", "Trade shows"],
+    "current_website": null,
+    "current_social_media_en": []
+  },
+
+  "competitors": {
+    "domains": ["competitor1.com", "competitor2.com", "competitor3.com"],
+    "notes": "Add any known competitor positioning or strengths"
+  },
+
+  "market_data": {
+    "global_market_size_usd_bn": null,
+    "target_region_market_size_usd_bn": null,
+    "cagr_pct": null,
+    "forecast_year": 2030,
+    "forecast_size_usd_bn": null,
+    "china_manufacturing_share_pct": null,
+    "target_market_import_volume_usd_bn": null
+  },
+
+  "business_context": {
+    "pain_points": [
+      "No independent website — buyers cannot find company via Google",
+      "Low inquiry conversion rate vs. industry benchmark",
+      "Brand invisible outside Alibaba platform"
+    ],
+    "unique_advantages": [
+      "X years of manufacturing experience",
+      "Multiple international certifications",
+      "Competitive FOB pricing"
+    ],
+    "budget_range_cny": null
+  },
+
+  "design": {
+    "style": "consulting",
+    "primary_color": "#1B2A4A",
+    "accent_color": "#F59E0B",
+    "font_heading": "DM Sans",
+    "font_body": "Noto Sans SC",
+    "notes": "Update after completing Step 3 (design style selection)"
+  }
+}
