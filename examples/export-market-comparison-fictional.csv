@@ -1,0 +1,3 @@
+market,product_and_buyer,trade_period_and_code,trade_source,buyer_query,buyer_evidence,delivery_capability,open_question,next_decision
+Market A (fictional),Logo umbrellas for event agencies,2024 / HS code pending,,branded umbrellas bulk quote,Sample procurement brief asks for logo and quantity,Sample packing sheet available,Confirm HS code and validate a real buyer request,Hold until evidence is attached
+Market B (fictional),Compact umbrellas for independent shops,2024 / HS code pending,,wholesale compact umbrellas,Illustrative buyer type only,Sample carton dimensions missing,Verify buyer type and packed dimensions,Collect missing evidence before shortlist

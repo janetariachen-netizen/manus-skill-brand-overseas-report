@@ -31,6 +31,16 @@ brand-overseas-report/
 
 ## Required Inputs
 
+### Compare two export markets
+
+Start with a product, a buyer and one decision the factory needs to make. Keep the trade year and product code consistent. Save the buyer's procurement evidence, the factory's delivery constraints and what would change the decision.
+
+- [Download the blank export market research worksheet](templates/export-market-comparison.csv).
+- [Inspect a filled example using two fictional markets](examples/export-market-comparison-fictional.csv). A blank source shows where the researcher still has to collect evidence.
+- [Read the public B2B export market research report and case notes](https://cjing.me/reports/#market-worksheet). The umbrella case compares buyer intent in a UK branded-umbrella inquiry with a single-product retail page.
+
+The CSV files open directly in a spreadsheet and can be used independently of the optional competitor-data collection workflow.
+
 ### File A: Company Information Sheet
 Key fields: company name (CN + EN), factory size, headcount, certifications, product categories, FOB price range, target markets, current sales channels, competitor websites, pain points, unique advantages.
 
